@@ -1,6 +1,9 @@
 // ==UserScript==
 // @name         DCUI: treat NL as allowed on web
+// @version      0.1.0
 // @license      GPL-3.0-or-later
+// @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/dcuniverseinfinite-allow-dutch-browser/main/dcuniverseinfinite-allow-dutch-browsers.js
+// @downloadURL  https://raw.githubusercontent.com/DutchProcrastinator/dcuniverseinfinite-allow-dutch-browser/main/dcuniverseinfinite-allow-dutch-browsers.js
 // @match        https://www.dcuniverseinfinite.com/*
 // @run-at       document-start
 // @grant        none
