@@ -17,7 +17,7 @@ The script runs at `document-start` and uses no special grants.
 ## Installation
 
 1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/).
-2. Open `dcuniverseinfinite-allow-dutch-browsers.user.js` from this repository and install it.
+2. Open `dcui-allow-nl.user.js` from this repository and install it.
 3. Visit DC Universe Infinite. The browser console should show `[DCUI] claims patched` when the claims response is processed.
 
 ## Disclaimer

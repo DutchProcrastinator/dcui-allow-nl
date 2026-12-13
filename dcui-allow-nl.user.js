@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         DCUI: treat NL as allowed on web
-// @namespace    https://github.com/DutchProcrastinator/dcuniverseinfinite-allow-dutch-browser
-// @version      0.1.1
+// @namespace    https://github.com/DutchProcrastinator/dcui-allow-nl
+// @version      0.1.2
 // @description  Patches DC Universe Infinite claims responses so Dutch (NL) browsers are treated as allowed on the web.
 // @license      GPL-3.0-or-later
-// @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/dcuniverseinfinite-allow-dutch-browser/main/dcuniverseinfinite-allow-dutch-browsers.user.js
-// @downloadURL  https://raw.githubusercontent.com/DutchProcrastinator/dcuniverseinfinite-allow-dutch-browser/main/dcuniverseinfinite-allow-dutch-browsers.user.js
+// @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/dcui-allow-nl/main/dcui-allow-nl.user.js
+// @downloadURL  https://raw.githubusercontent.com/DutchProcrastinator/dcui-allow-nl/main/dcui-allow-nl.user.js
 // @match        https://www.dcuniverseinfinite.com/*
 // @run-at       document-start
 // @grant        none
